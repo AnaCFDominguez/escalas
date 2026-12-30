@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11.5 8 559 559">
+  <!-- A logo do Ahoy, redesenhada a partir de logo-referencia.png. Sem fundo: o azul dela é #00123C. -->
+  <defs>
+    <linearGradient id="branco" x1="200" y1="146" x2="430" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fafafe"/>
+      <stop offset="1" stop-color="#f2f3fc"/>
+    </linearGradient>
+    <linearGradient id="onda" x1="78" y1="0" x2="455" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#289bdb"/>
+      <stop offset="0.45" stop-color="#40a8dd"/>
+      <stop offset="1" stop-color="#66c2eb"/>
+    </linearGradient>
+    <linearGradient id="sombra" x1="0" y1="146" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#374d79"/>
+      <stop offset="0.33" stop-color="#294677"/>
+      <stop offset="0.65" stop-color="#1d3c70"/>
+      <stop offset="1" stop-color="#163266"/>
+    </linearGradient>
+    <linearGradient id="some" x1="305" y1="146" x2="359.9" y2="117.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0.43"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="recorte" maskUnits="userSpaceOnUse" x="0" y="0" width="582" height="575">
+      <path d="M299 146H368Q371 146 372.5 149L507 400H431Z" fill="url(#some)"/>
+      <path d="M339.5 219L346 213L388 293L378 296Z" fill="#000"/>
+      <path d="M340 284L384 288Q392 296 412 304Q436 317 457 341Q428 333 396 332L340 332Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M299 146H368Q371 146 372.5 149L507 400H431Z" fill="url(#sombra)" mask="url(#recorte)"/>
+  <path d="M252 146H297Q300 146 302 149.5L376 292.5Q346 286 316 286.5Q312.5 286.5 311 283.5L276 213.5L223 318Q221 322 217.5 324.5C194 341 168 355.5 136 361L246.5 149.5Q248.5 146 252 146Z" fill="url(#branco)"/>
+  <path d="M331.5 327Q362 326 390 328Q394.5 328.5 396.5 332.5L431.5 400.5H370Q368 400.5 367 398.5Z" fill="url(#branco)"/>
+  <path d="M78 377C82.3 376.8 95 376.9 104 376C113 375.1 122.7 373.6 132 371.5C141.3 369.4 150.7 366.8 160 363.5C169.3 360.2 178.7 356.3 188 351.5C197.3 346.8 206.7 340.7 216 335C225.3 329.3 234.7 322.6 244 317.5C253.3 312.4 262.7 307.9 272 304.5C281.3 301.1 290.7 298.7 300 297C309.3 295.3 318.7 294.7 328 294.5C337.3 294.3 346.7 294.8 356 296C365.3 297.3 374.7 299 384 302C393.3 305 400.2 307.7 412 314C423.8 320.3 447.8 335.7 455 340C450.2 338.1 435.5 331.8 426 328.5C416.5 325.3 407.3 322.3 398 320.5C388.7 318.7 379.3 318 370 317.5C360.7 317 351.3 316.7 342 317.5C332.7 318.3 323.3 320.2 314 322.5C304.7 324.8 295.3 327.7 286 331.5C276.7 335.3 267.3 340.4 258 345.5C248.7 350.6 239.3 356.9 230 362C220.7 367.1 211.3 372.3 202 376C192.7 379.8 183.3 382.6 174 384.5C164.7 386.4 155.3 387.4 146 387.5C136.7 387.6 129.3 386.8 118 385C106.7 383.3 84.7 378.3 78 377Z" fill="url(#onda)"/>
+</svg>

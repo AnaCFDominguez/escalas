@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="./icones/favicon-64.png" />
+    <!-- O iPhone usa este ícone quando o app vai para a tela inicial -->
+    <link rel="apple-touch-icon" href="./icones/apple-touch-icon.png" />
+    <!-- A cor da barra do celular (azul-marinho da logo) -->
+    <meta name="theme-color" content="#00123C" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Calendário das escalas de embarque, com as folgas em comum." />
+    <title>Ahoy</title>
+    <!-- A abertura: a tela toda no azul-marinho, com a logo (sem fundo) no meio. Já aparece antes de o app
+         carregar (#root vazio) e continua igual enquanto o banco abre (.abertura, no App.tsx). -->
+    <style>#root:empty,.abertura{background:#00123c url(./icones/logo.svg) 50%/12rem no-repeat;position:fixed;inset:0}</style>
+    <!-- O modo escuro e a língua entram antes de a tela ser desenhada, para ela não piscar -->
+    <script>
+      try {
+        if (localStorage.getItem('escalas.tema') === 'escuro') document.documentElement.dataset.tema = 'escuro'
+        if (localStorage.getItem('escalas.lingua') === 'en') document.documentElement.lang = 'en'
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-qyuxCrIQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-1AU4Jjht.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
